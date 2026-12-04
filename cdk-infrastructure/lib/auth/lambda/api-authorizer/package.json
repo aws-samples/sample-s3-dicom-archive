@@ -9,6 +9,6 @@
     "jsonwebtoken": "9.0.2",
     "jwks-rsa": "3.2.0",
     "mysql2": "3.24.5",
-    "@aws-sdk/client-secrets-manager": "3.929.0"
+    "@aws-sdk/client-secrets-manager": "3.1184.0"
   }
 }
